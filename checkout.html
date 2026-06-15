@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <!-- Basic -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <!-- Mobile Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <!-- Site Metas -->
+  <meta name="keywords" content="عبايات، طرح ، نقاب" />
+  <meta name="description" content="تسوق أرقى وأحدث العبايات من متجر عبايات عزة." />
+  <meta name="author" content="عزة للعبايات" />
+  <link rel="shortcut icon" href="img/logo-azza.png" type="image/x-icon">
+
+  <title>
+    Azza
+  </title>
+
+  <!-- icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.css" crossorigin="">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+
+  <!-- fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- bootstrap core css -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+
+  <!--SWIPER CSS -->
+  <link rel="stylesheet" href="css/swiper-bundle.min.css">
+
+  <!-- css -->
+  <link href="css/style.css" rel="stylesheet" />
+
+</head>
+
+<body>
+  <div class="hero_area">
+    <!-- header section strats -->
+    <header class="header_section">
+      <nav class="navbar navbar-expand-lg custom_nav-container">
+        <div class="container-fluid" style="padding:0px 20px;">
+
+          <div class="navbar-icons-left">
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class=""></span>
+            </button>
+            <a href="login.html" class="icon-link">
+              <i class="far fa-user"></i>
+            </a>
+            <a href="wishlist.html" class="icon-link">
+              <i class="far fa-heart"></i>
+            </a>
+          </div>
+
+          <a class="navbar-brand mx-auto" href="index.html">
+            <img src="img/logo-azza2.png" alt="Azza Logo" class="navbar-logo">
+          </a>
+
+          <div class="navbar-icons-right">
+
+            <!-- نموذج البحث المخفي -->
+            <div class="search-container">
+              <input type="text" id="searchInput" placeholder="بحث...">
+              <a href="#" class="icon-link" id="searchIcon">
+                <i class="fas fa-search"></i>
+              </a>
+            </div>
+
+
+
+
+            <a href="cart.html" class="icon-link">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="cart-count">0</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav">
+            <li class="nav-item active">
+              <a class="nav-link" href="index.html">وصل حديثاً</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="product-page.html">
+                تخفيضات
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="product-page.html">
+                عبايات سوداء
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="product-page.html">
+                عبايات ملونة
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="product-page.html">
+                عبايات كلوش
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="product-page.html">
+                عبايات بشت
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="product-page.html">
+                طرح ونقابات
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="product-page.html">
+                جميع الأقسام
+              </a>
+            </li>
+          </ul>
+
+        </div>
+      </nav>
+    </header>
+    <!-- end header section -->
+
+  </div>
+  <!-- end hero area -->
+
+  <div class="breadcrumb-2">
+    <a href="/" class="breadcrumb__link">الرئيسية</a> &gt;
+    <a href="/cart.html" class="breadcrumb__current">سلة المشتريات </a>&gt;
+    <span class="breadcrumb__current">الدفع</span>
+  </div>
+
+  <!-- Checkout section -->
+
+  <section class="checkout-section">
+    
+    <div class="checkout-container">
+      <div class="step-container">
+        <div class="step">
+          <div class="icon">
+            <i class="fas fa-check"></i>
+          </div>
+          <span>سلة المشتريات</span>
+        </div>
+        <div class="step-line"></div>
+        <div class="step active">
+          <div class="icon active">
+            <i class="fas fa-check"></i>
+          </div>
+          <span>الدفع</span>
+        </div>
+      </div>
+
+      <!-- عنوان الشحن -->
+      <div class="checkout-item checkout-gold">
+        <div class="icon-container">
+          <div class="circle-icon" id="circle-icon"></div>
+          <button class="toggle-btn" data-target="#shipping-address" onclick="toggleCircleColor()">
+            <span>عنوان الشحن</span>
+          </button>
+        </div>
+      
+        <div class="dropdown-content" id="shipping-address">
+          <select id="address-selector" onchange="displayAddressDetails()" class="address-select">
+            <option>اختر العنوان</option>
+            <option value="address1"><span>الرياض</span>، <span>العليا</span>، <span>شارع الملك فهد</span></option>
+            <option value="address2"><span>جدة</span>، <span>الروضة</span>، <span>شارع الأمير محمد بن عبد العزيز</span></option>
+            <option value="new">إضافة عنوان جديد</option>
+          </select>
+          
+          <div class="address-details" id="address1-details" style="display: none;">
+            <div class="address-item">
+              <strong>الاسم الكامل:</strong>
+              <span>محمد علي</span>
+            </div>
+            <div class="address-item">
+              <strong>المدينة:</strong>
+              <span>الرياض</span>
+            </div>
+            <div class="address-item">
+              <strong>الحي:</strong>
+              <span>العليا</span>
+            </div>
+            <div class="address-item">
+              <strong>العنوان:</strong>
+              <span>شارع الملك فهد</span>
+            </div>
+            <div class="address-item">
+              <strong>رقم الجوال:</strong>
+              <span>0501234567</span>
+            </div>
+          </div>
+
+          <div class="address-details" id="address2-details" style="display: none;">
+            <div class="address-item">
+              <strong>الاسم الكامل:</strong>
+              <span>أحمد عبد الله</span>
+            </div>
+            <div class="address-item">
+              <strong>المدينة:</strong>
+              <span>جدة</span>
+            </div>
+            <div class="address-item">
+              <strong>الحي:</strong>
+              <span>الروضة</span>
+            </div>
+            <div class="address-item">
+              <strong>العنوان:</strong>
+              <span>شارع الأمير محمد بن عبد العزيز</span>
+            </div>
+            <div class="address-item">
+              <strong>رقم الجوال:</strong>
+              <span>0501234567</span>
+            </div>
+          </div>
+
+          <!-- نموذج إضافة عنوان جديد -->
+          <div class="new-address-form" id="new-address-form" style="display: none;">
+            <div class="form-group">
+              <label for="full-name">الاسم الكامل</label>
+              <input type="text" id="full-name" placeholder="أدخل الاسم الكامل" />
+            </div>
+            <div class="form-group">
+              <label for="city">المدينة</label>
+              <input type="text" id="city" placeholder="أدخل المدينة" />
+            </div>
+            <div class="form-group">
+              <label for="neighborhood">الحي</label>
+              <input type="text" id="neighborhood" placeholder="أدخل الحي" />
+            </div>
+            <div class="form-group">
+              <label for="address">العنوان</label>
+              <input type="text" id="address" placeholder="أدخل العنوان" />
+            </div>
+            <div class="form-group">
+              <label for="phone-number">رقم الجوال</label>
+              <input type="tel" id="phone-number" placeholder="أدخل رقم الجوال" />
+            </div>
+            <button type="submit" class="submit-btn">حفظ</button>
+          </div>
+          
+        </div>
+      </div>
+      
+
+      <!-- شركة الشحن -->
+      <div class="checkout-item checkout-gold">
+        <div class="icon-container">
+          <div class="circle-icon" id="circle-icon-2"></div>
+          <button class="toggle-btn" data-target="#shipping-company" onclick="toggleCircleColor2()">شركة الشحن</button>
+        </div>
+        <div class="dropdown-content" id="shipping-company">
+          <ul class="shipping-options">
+            <li class="shipping-option">
+              <label class="shipping-icon">
+                <input type="radio" name="shipping" />
+                <img src="img\aramex.png" alt="أرامكس" class="shipping-logo" />
+                <span class="shipping-name">شركة أرامكس</span>
+                <span>(4-3 ايام عمل)</span>
+                <span class="line"></span>
+                <span>25 ر.س</span>
+              </label>
+            </li>
+            <li class="shipping-option">
+              <label class="shipping-icon">
+                <input type="radio" name="shipping" />
+                <img src="img/dhl.png" alt="دي إتش إل" class="shipping-logo" />
+                <span class="shipping-name">شركة DHL</span>
+                <span>(3-2 ايام عمل)</span>
+                <span class="line"></span>
+                <span>30 ر.س</span>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- checkout -->
+      <div class="checkout-item checkout-gold">
+        <div class="icon-container">
+          <div class="circle-icon" id="circle-icon-3"></div>
+          <button class="toggle-btn" data-target="#payment-method" onclick="toggleCircleColor3()">طرق الدفع</button>
+        </div>
+        <div class="dropdown-content" id="payment-method">
+          <ul>
+            <li class="shipping-option">
+              <label class="shipping-icon">
+                <input type="radio" name="payment" value="paypal" onclick="hideCreditCardFields()" />
+                <img src="img/apple-pay.png" class="shipping-logo" />
+                <span class="shipping-name">Apple pay</span>
+              </label>
+            </li>
+            <li class="shipping-option">
+              <label class="shipping-icon">
+                <input type="radio" name="payment" value="card" id="credit-card" onclick="toggleCreditCardFields()"/>
+                <img src="img/card-pay.png" alt="دي إتش إل" class="shipping-logo" />
+                <span class="shipping-name">بطاقة الائتمان</span>
+              </label>
+            </li>
+            <li class="shipping-option">
+              <label class="shipping-icon">
+                <input type="radio" name="payment" value="cod" onclick="hideCreditCardFields()" />
+                <img src="img/cash-pay.png" class="shipping-logo" />
+                <span class="shipping-name">الدفع نقداً عند الاستلام</span>
+              </label>
+            </li>
+
+          </ul>
+        </div>
+        <div id="credit-card-fields" class="credit-card-fields" style="display: none;">
+          <p>أدخل بيانات بطاقة الائتمان:</p>
+          <div class="card-logos">
+            <img src="img/pay.png" class="card-logo" />
+          </div>
+          <div class="credit-card-field">
+            <div class="input-container">
+              <input type="tel" placeholder="رقم البطاقة" class="credit-input" id="card-number" pattern="[0-9]{13,19}"
+                maxlength="19" inputmode="numeric" />
+            </div>
+          </div>
+          <div class="credit-card-field">
+            <div class="input-container">
+              <input type="text" placeholder="تاريخ الانتهاء (MM/YY)" class="credit-input" id="expiry-date"
+                maxlength="5" pattern="\d{2}\/\d{2}" inputmode="numeric" />
+            </div>
+            <div class="input-container">
+              <input type="text" placeholder="رمز الأمان (CVV)" class="credit-input" id="cvv" maxlength="3"
+                pattern="\d{3}" inputmode="numeric" />
+            </div>
+          </div>
+          <div class="credit-card-field">
+            <div class="input-container">
+              <input type="text" placeholder="اسم صاحب البطاقة" class="credit-input" id="card-name" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--  all price -->
+      <div class="checkout-item checkout-gold">
+        <div class="checkout-container-2 discount-bottom checkout-gold">
+          <div class="checkout-btn">
+            <input type="text" placeholder="أدخل كود الخصم" />
+            <button class="btn">تطبيق</button>
+          </div>
+        </div>
+
+        <div class="checkout-item-2">
+          <p>المجموع الفرعي</p>
+          <p>570 ر.س</p>
+        </div>
+
+        <div class="checkout-item-2">
+          <p>رسوم الشحن</p>
+          <p>30 ر.س</p>
+        </div>
+
+        <div class="checkout-item-2">
+          <p>الخصم</p>
+          <p>0 ر.س</p>
+        </div>
+        <hr />
+        <div class="checkout-item-2 ">
+          <p><b>المجموع شامل الضريبة</b></p>
+          <p>600 ر.س</p>
+        </div>
+      </div>
+
+      <a href="thank_you.html">
+        <button class="submit-btn">الدفع</button>
+      </a>
+
+  </section>
+
+  <!-- end Checkout section -->
+
+  <!-- info section -->
+
+  <section class="info_section">
+    <div class="info-container">
+      <div class="row">
+        <div class="col-md-8 col-lg-6">
+          <div class="logo-and-text">
+            <img src="img/logo-azza.png" alt="Logo" class="logo-img">
+            <p>
+              "عبايات عزة" تقدم لكِ أرقى التصاميم من العبايات، تجمع بين الفخامة والراحة. نحرص على تقديم منتجات عالية
+              الجودة تناسب ذوقك الخاص وتضمن لكِ إطلالة أنيقة في كل مناسبة.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4 col-lg-3">
+          <h6>روابط مهمة</h6>
+          <div class="info_link-box">
+            <a href="shipping-policy.html">
+              <span>سياسة الطلب والشحن والتوصيل</span>
+            </a>
+            <a href="return_exchange_policy.html">
+              <span>سياسة الاستبدال والاسترجاع</span>
+            </a>
+            <a href="privacy-policy.html">
+              <span>سياسة الخصوصية</span>
+            </a>
+            <a href="size_guide.html">
+              <span>دليل المقاسات</span>
+            </a>
+          </div>
+        </div>
+        <div class="contact-item col-md-4 col-lg-3">
+          <h6>تواصل معنا</h6>
+          <div class="social_container">
+            <div class="social_box">
+              <a href="https://api.whatsapp.com/send/?phone=966557821229&text&type=phone_number&app_absent=0"
+                target="_blank">
+                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.snapchat.com/add/azzadesign" target="_blank">
+                <i class="fab fa-snapchat" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.instagram.com/azzadesign01?igsh=MWFjdXQybHMyMXh3bA==" target="_blank">
+                <i class="fab fa-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <div class="info_link-box">
+            <a href="tel:+966532736895" target="_blank">
+              <i class="fa fa-phone" aria-hidden="true"></i>
+              <span>+966532736895</span>
+            </a>
+            <a href="mailto:azza@gmail.com" target="_blank">
+              <i class="fa fa-envelope" aria-hidden="true"></i>
+              <span>azza@gmail.com</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+
+    </div>
+  <!-- footer section -->
+  <footer class=" footer_section">
+    <div class="container">
+      <p>
+        &copy; الحقوق محفوظة <span id="displayYear"></span>
+        <a href="https://html.design/">| متجر عزة للعبايات</a>
+      </p>
+    </div>
+  </footer>
+  <!-- footer section -->
+
+</section>
+
+  <!-- end info section -->
+
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
+  </script>
+
+  <!--=============== SWIPER JS ===============-->
+  <script src="js/swiper-bundle.min.js"></script>
+
+  <!--=============== MAIN JS ===============-->
+  <script src="js/main.js"></script>
+
+  <script>
+    // أزرار فتح وإغلاق المحتوى
+    document.querySelectorAll(".toggle-btn").forEach((button) => {
+      button.addEventListener("click", function () {
+        const target = document.querySelector(this.getAttribute("data-target"));
+        if (target.style.display === "block") {
+          target.style.display = "none";
+        } else {
+          document.querySelectorAll(".dropdown-content").forEach((content) => {
+            content.style.display = "none";
+          });
+          target.style.display = "block";
+        }
+      });
+    });
+  
+
+  </script>
+  <script>
+    function displayAddressDetails() {
+      const selectedAddress = document.getElementById('address-selector').value;
+      
+      // إخفاء جميع العناوين والنماذج
+      document.getElementById('address1-details').style.display = 'none';
+      document.getElementById('address2-details').style.display = 'none';
+      document.getElementById('new-address-form').style.display = 'none';
+      
+      // عرض العنوان المحدد
+      if (selectedAddress === 'address1') {
+        document.getElementById('address1-details').style.display = 'block';
+      } else if (selectedAddress === 'address2') {
+        document.getElementById('address2-details').style.display = 'block';
+      } else if (selectedAddress === 'new') {
+        document.getElementById('new-address-form').style.display = 'block';
+      }
+    }
+  </script>
+  <script>
+    function toggleCircleColor() {
+      const circle = document.getElementById('circle-icon');
+      circle.classList.toggle('active');
+    }
+    function toggleCircleColor2() {
+      const circle = document.getElementById('circle-icon-2');
+      circle.classList.toggle('active');
+    }
+    function toggleCircleColor3() {
+      const circle = document.getElementById('circle-icon-3');
+      circle.classList.toggle('active');
+    }
+  </script>
+  
+  <script>
+    function toggleCreditCardFields() {
+      const creditCardFields = document.getElementById("credit-card-fields");
+      creditCardFields.style.display = "block"; 
+    }
+
+    function hideCreditCardFields() {
+      const creditCardFields = document.getElementById("credit-card-fields");
+      creditCardFields.style.display = "none"; 
+    }
+
+
+    document.getElementById('expiry-date').addEventListener('input', function (e) {
+      let value = e.target.value;
+      // إزالة أي حرف غير رقمي
+      value = value.replace(/\D/g, '');
+
+      if (value.length >= 2) {
+        value = value.slice(0, 2) + '/' + value.slice(2, 4);
+      }
+
+      e.target.value = value;
+    });
+  </script>
+   <script>
+    document.getElementById("searchIcon").addEventListener("click", function (e) {
+      e.preventDefault();
+      var searchInput = document.getElementById("searchInput");
+
+      searchInput.classList.toggle("active");
+
+      if (searchInput.value.length > 0 && !searchInput.classList.contains("active")) {
+        searchInput.classList.add("active");
+      }
+    });
+
+    document.getElementById("searchInput").addEventListener("blur", function () {
+      var searchInput = document.getElementById("searchInput");
+      if (searchInput.value.length === 0) {
+        searchInput.classList.remove("active");
+      }
+    });
+  </script>
+
+
+</body>
+
+</html>
